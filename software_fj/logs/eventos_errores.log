@@ -1,0 +1,107 @@
+2026-06-28 09:37:54 | INFO     | ===== INICIO DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:37:54 | INFO     | Cliente registrado: Cliente #1 | Laura Gómez | Doc: 1042587963 | laura.gomez@correo.com | Tel: 3001234567 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:37:54 | INFO     | Cliente registrado: Cliente #2 | Andrés Pérez | Doc: 1098745632 | andres.perez@correo.com | Tel: 3109876543 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:37:54 | ERROR    | Registro de cliente fallido (10A4587): [2026-06-28 09:37:54] El documento '10A4587' debe contener únicamente números.
+2026-06-28 09:37:54 | ERROR    | Registro de cliente fallido (1076543210): [2026-06-28 09:37:54] El correo 'maria.torres-correo.com' no tiene un formato válido.
+2026-06-28 09:37:54 | INFO     | Servicio registrado: [Sala] Sala Ejecutiva A | Ubicación: Piso 3 | Capacidad: 10 personas | Costo base/hora: $50,000.00 | Disponible
+2026-06-28 09:37:54 | INFO     | Servicio registrado: [Equipo] Videobeam Epson X200 | Tipo: Videoproyector | Unidades disponibles: 3 | Costo base/día: $35,000.00 | Disponible
+2026-06-28 09:37:54 | ERROR    | Registro de servicio fallido (AlquilerEquipoServicio): [2026-06-28 09:37:54] El costo base debe ser mayor que cero.
+2026-06-28 09:37:54 | INFO     | Servicio registrado: [Asesoría] Asesoría en Ciberseguridad | Especialista: Ing. Pedro Sánchez | Nivel: avanzado | Costo base/hora: $80,000.00 | Disponible
+2026-06-28 09:37:54 | INFO     | Reserva #9 procesada correctamente. Costo calculado: $178500.00
+2026-06-28 09:37:54 | DEBUG    | Intento de procesamiento finalizado para la reserva #9.
+2026-06-28 09:37:54 | INFO     | Reserva #9 CONFIRMADA para el cliente Laura Gómez.
+2026-06-28 09:37:54 | DEBUG    | Intento de confirmación finalizado para la reserva #9.
+2026-06-28 09:37:54 | INFO     | Reserva #10 procesada correctamente. Costo calculado: $66150.00
+2026-06-28 09:37:54 | DEBUG    | Intento de procesamiento finalizado para la reserva #10.
+2026-06-28 09:37:54 | INFO     | Reserva #10 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:37:54 | DEBUG    | Intento de confirmación finalizado para la reserva #10.
+2026-06-28 09:37:54 | ERROR    | Reserva #11 no procesada: [2026-06-28 09:37:54] No fue posible procesar la reserva #11: [2026-06-28 09:37:54] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:37:54 | DEBUG    | Intento de procesamiento finalizado para la reserva #11.
+2026-06-28 09:37:54 | ERROR    | Procesamiento de reserva #11 interrumpido: [2026-06-28 09:37:54] No fue posible procesar la reserva #11: [2026-06-28 09:37:54] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:37:54 | ERROR    | Reserva #12 no procesada: [2026-06-28 09:37:54] El servicio 'Sala Ejecutiva A' no está disponible actualmente.
+2026-06-28 09:37:54 | DEBUG    | Intento de procesamiento finalizado para la reserva #12.
+2026-06-28 09:37:54 | INFO     | Reserva #13 procesada correctamente. Costo calculado: $594048.00
+2026-06-28 09:37:54 | DEBUG    | Intento de procesamiento finalizado para la reserva #13.
+2026-06-28 09:37:54 | INFO     | Reserva #13 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:37:54 | DEBUG    | Intento de confirmación finalizado para la reserva #13.
+2026-06-28 09:37:54 | INFO     | Reserva #9 CANCELADA. Motivo: Cambio de agenda del cliente
+2026-06-28 09:37:54 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:37:54 | WARNING  | [2026-06-28 09:37:54] La reserva #9 ya se encontraba cancelada.
+2026-06-28 09:37:54 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:37:54 | INFO     | ===== FIN DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:44:19 | INFO     | ===== INICIO DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:44:19 | INFO     | Cliente registrado: Cliente #1 | Laura Gómez | Doc: 1042587963 | laura.gomez@correo.com | Tel: 3001234567 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:44:19 | INFO     | Cliente registrado: Cliente #2 | Andrés Pérez | Doc: 1098745632 | andres.perez@correo.com | Tel: 3109876543 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:44:19 | ERROR    | Registro de cliente fallido (10A4587): [2026-06-28 09:44:19] El documento '10A4587' debe contener únicamente números.
+2026-06-28 09:44:19 | ERROR    | Registro de cliente fallido (1076543210): [2026-06-28 09:44:19] El correo 'maria.torres-correo.com' no tiene un formato válido.
+2026-06-28 09:44:19 | INFO     | Servicio registrado: [Sala] Sala Ejecutiva A | Ubicación: Piso 3 | Capacidad: 10 personas | Costo base/hora: $50,000.00 | Disponible
+2026-06-28 09:44:19 | INFO     | Servicio registrado: [Equipo] Videobeam Epson X200 | Tipo: Videoproyector | Unidades disponibles: 3 | Costo base/día: $35,000.00 | Disponible
+2026-06-28 09:44:19 | ERROR    | Registro de servicio fallido (AlquilerEquipoServicio): [2026-06-28 09:44:19] El costo base debe ser mayor que cero.
+2026-06-28 09:44:19 | INFO     | Servicio registrado: [Asesoría] Asesoría en Ciberseguridad | Especialista: Ing. Pedro Sánchez | Nivel: avanzado | Costo base/hora: $80,000.00 | Disponible
+2026-06-28 09:44:19 | INFO     | Reserva #9 procesada correctamente. Costo calculado: $178500.00
+2026-06-28 09:44:19 | DEBUG    | Intento de procesamiento finalizado para la reserva #9.
+2026-06-28 09:44:19 | INFO     | Reserva #9 CONFIRMADA para el cliente Laura Gómez.
+2026-06-28 09:44:19 | DEBUG    | Intento de confirmación finalizado para la reserva #9.
+2026-06-28 09:44:19 | INFO     | Reserva #10 procesada correctamente. Costo calculado: $66150.00
+2026-06-28 09:44:19 | DEBUG    | Intento de procesamiento finalizado para la reserva #10.
+2026-06-28 09:44:19 | INFO     | Reserva #10 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:44:19 | DEBUG    | Intento de confirmación finalizado para la reserva #10.
+2026-06-28 09:44:19 | ERROR    | Reserva #11 no procesada: [2026-06-28 09:44:19] No fue posible procesar la reserva #11: [2026-06-28 09:44:19] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:44:19 | DEBUG    | Intento de procesamiento finalizado para la reserva #11.
+2026-06-28 09:44:19 | ERROR    | Procesamiento de reserva #11 interrumpido: [2026-06-28 09:44:19] No fue posible procesar la reserva #11: [2026-06-28 09:44:19] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:44:19 | ERROR    | Reserva #12 no procesada: [2026-06-28 09:44:19] El servicio 'Sala Ejecutiva A' no está disponible actualmente.
+2026-06-28 09:44:19 | DEBUG    | Intento de procesamiento finalizado para la reserva #12.
+2026-06-28 09:44:19 | INFO     | Reserva #13 procesada correctamente. Costo calculado: $594048.00
+2026-06-28 09:44:19 | DEBUG    | Intento de procesamiento finalizado para la reserva #13.
+2026-06-28 09:44:19 | INFO     | Reserva #13 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:44:19 | DEBUG    | Intento de confirmación finalizado para la reserva #13.
+2026-06-28 09:44:19 | INFO     | Reserva #9 CANCELADA. Motivo: Cambio de agenda del cliente
+2026-06-28 09:44:19 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:44:19 | WARNING  | [2026-06-28 09:44:19] La reserva #9 ya se encontraba cancelada.
+2026-06-28 09:44:19 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:44:19 | INFO     | ===== FIN DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:46:02 | INFO     | ===== INICIO DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:46:02 | INFO     | Cliente registrado: Cliente #1 | Laura Gómez | Doc: 1042587963 | laura.gomez@correo.com | Tel: 3001234567 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:46:02 | INFO     | Cliente registrado: Cliente #2 | Andrés Pérez | Doc: 1098745632 | andres.perez@correo.com | Tel: 3109876543 | Estado: Activo | Reservas asociadas: 0
+2026-06-28 09:46:02 | ERROR    | Registro de cliente fallido (10A4587): [2026-06-28 09:46:02] El documento '10A4587' debe contener únicamente números.
+2026-06-28 09:46:02 | ERROR    | Registro de cliente fallido (1076543210): [2026-06-28 09:46:02] El correo 'maria.torres-correo.com' no tiene un formato válido.
+2026-06-28 09:46:02 | INFO     | Servicio registrado: [Sala] Sala Ejecutiva A | Ubicación: Piso 3 | Capacidad: 10 personas | Costo base/hora: $50,000.00 | Disponible
+2026-06-28 09:46:02 | INFO     | Servicio registrado: [Equipo] Videobeam Epson X200 | Tipo: Videoproyector | Unidades disponibles: 3 | Costo base/día: $35,000.00 | Disponible
+2026-06-28 09:46:02 | ERROR    | Registro de servicio fallido (AlquilerEquipoServicio): [2026-06-28 09:46:02] El costo base debe ser mayor que cero.
+2026-06-28 09:46:02 | INFO     | Servicio registrado: [Asesoría] Asesoría en Ciberseguridad | Especialista: Ing. Pedro Sánchez | Nivel: avanzado | Costo base/hora: $80,000.00 | Disponible
+2026-06-28 09:46:02 | INFO     | Reserva #9 procesada correctamente. Costo calculado: $178500.00
+2026-06-28 09:46:02 | DEBUG    | Intento de procesamiento finalizado para la reserva #9.
+2026-06-28 09:46:02 | INFO     | Reserva #9 CONFIRMADA para el cliente Laura Gómez.
+2026-06-28 09:46:02 | DEBUG    | Intento de confirmación finalizado para la reserva #9.
+2026-06-28 09:46:02 | INFO     | Reserva #10 procesada correctamente. Costo calculado: $66150.00
+2026-06-28 09:46:02 | DEBUG    | Intento de procesamiento finalizado para la reserva #10.
+2026-06-28 09:46:02 | INFO     | Reserva #10 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:46:02 | DEBUG    | Intento de confirmación finalizado para la reserva #10.
+2026-06-28 09:46:02 | ERROR    | Reserva #11 no procesada: [2026-06-28 09:46:02] No fue posible procesar la reserva #11: [2026-06-28 09:46:02] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:46:02 | DEBUG    | Intento de procesamiento finalizado para la reserva #11.
+2026-06-28 09:46:02 | ERROR    | Procesamiento de reserva #11 interrumpido: [2026-06-28 09:46:02] No fue posible procesar la reserva #11: [2026-06-28 09:46:02] La sala 'Sala Ejecutiva A' tiene capacidad para 10 personas; se solicitaron 50.
+2026-06-28 09:46:02 | ERROR    | Reserva #12 no procesada: [2026-06-28 09:46:02] El servicio 'Sala Ejecutiva A' no está disponible actualmente.
+2026-06-28 09:46:02 | DEBUG    | Intento de procesamiento finalizado para la reserva #12.
+2026-06-28 09:46:02 | INFO     | Reserva #13 procesada correctamente. Costo calculado: $594048.00
+2026-06-28 09:46:02 | DEBUG    | Intento de procesamiento finalizado para la reserva #13.
+2026-06-28 09:46:02 | INFO     | Reserva #13 CONFIRMADA para el cliente Andrés Pérez.
+2026-06-28 09:46:02 | DEBUG    | Intento de confirmación finalizado para la reserva #13.
+2026-06-28 09:46:02 | INFO     | Reserva #9 CANCELADA. Motivo: Cambio de agenda del cliente
+2026-06-28 09:46:02 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:46:02 | WARNING  | [2026-06-28 09:46:02] La reserva #9 ya se encontraba cancelada.
+2026-06-28 09:46:02 | DEBUG    | Intento de cancelación finalizado para la reserva #9.
+2026-06-28 09:46:02 | INFO     | ===== FIN DE LA SIMULACIÓN - SOFTWARE FJ =====
+2026-06-28 09:50:37 | INFO     | Reserva #6 procesada correctamente. Costo calculado: $20000.00
+2026-06-28 09:50:37 | DEBUG    | Intento de procesamiento finalizado para la reserva #6.
+2026-06-28 09:50:37 | INFO     | Reserva #6 CONFIRMADA para el cliente Luis Gómez.
+2026-06-28 09:50:37 | DEBUG    | Intento de confirmación finalizado para la reserva #6.
+2026-06-28 09:50:37 | INFO     | Reserva #6 CANCELADA. Motivo: No especificado
+2026-06-28 09:50:37 | DEBUG    | Intento de cancelación finalizado para la reserva #6.
+2026-06-28 09:50:37 | WARNING  | [2026-06-28 09:50:37] La reserva #6 ya se encontraba cancelada.
+2026-06-28 09:50:37 | DEBUG    | Intento de cancelación finalizado para la reserva #6.
+2026-06-28 09:50:37 | ERROR    | Reserva #9 no procesada: [2026-06-28 09:50:37] No fue posible procesar la reserva #9: [2026-06-28 09:50:37] La sala 'Sala C' tiene capacidad para 8 personas; se solicitaron 100.
+2026-06-28 09:50:37 | DEBUG    | Intento de procesamiento finalizado para la reserva #9.
+2026-06-28 09:50:37 | INFO     | Reserva #12 procesada correctamente. Costo calculado: $40000.00
+2026-06-28 09:50:37 | DEBUG    | Intento de procesamiento finalizado para la reserva #12.
+2026-06-28 09:50:37 | INFO     | Reserva #12 CONFIRMADA para el cliente Luis Gómez.
+2026-06-28 09:50:37 | DEBUG    | Intento de confirmación finalizado para la reserva #12.
